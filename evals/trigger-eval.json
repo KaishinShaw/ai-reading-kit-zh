@@ -1,0 +1,18 @@
+[
+  {"query": "我上传了《原则》的PDF，想在两个小时内速通这本书，按目录讲清楚、画思维导图、推书推电影再做个闯关小游戏", "should_trigger": true},
+  {"query": "#AI读书 帮我速通《枪炮、病菌与钢铁》，我要能直接打开看的精读HTML、思维导图和互动答题游戏", "should_trigger": true},
+  {"query": "刚买了本英文原版书的EPUB，没时间逐页啃，帮我拆书做成1-2小时速通包，顺便推荐三本相关中文书和对应纪录片片段", "should_trigger": true},
+  {"query": "Can you build a 2-hour visual speedrun study kit for 'Designing Data-Intensive Applications' with chapter walkthrough, mind map, follow-up books/movies, and a playable HTML game?", "should_trigger": true},
+  {"query": "把这本 PDF（~/Downloads/nonviolent-comm.pdf）用五步读书法速通归档到我的书架里", "should_trigger": true},
+  {"query": "我想快速吃透《置身事内》，除了目录精讲和导图，还想配几部大陆或香港的纪录片/电视剧具体集数对照着看，最后给我出个通关游戏", "should_trigger": true},
+  {"query": "帮我把这个长篇读书笔记整理成一套可交互的速通学习包并归档", "should_trigger": true},
+  {"query": "给没看过《乌合之众》的朋友做一套速通材料，包含精读页、导图和边玩边懂的闯关游戏", "should_trigger": true},
+  {"query": "把这份发票 PDF 合并一下并加上水印", "should_trigger": false},
+  {"query": "帮我把这段会议纪要转成一个 Markmap 思维导图就行，不需要别的", "should_trigger": false},
+  {"query": "画一个微服务网关到数据库缓存的架构图，用 HTML 可视化解释", "should_trigger": false},
+  {"query": "推荐几部周末放松看的美国喜剧电影", "should_trigger": false},
+  {"query": "用 Python 写一个贪吃蛇网页小游戏", "should_trigger": false},
+  {"query": "帮我写一个新技能 SKILL.md，规范我们团队的 PR Review 流程", "should_trigger": false},
+  {"query": "把这篇英文学术论文 PDF 翻译成简体中文 Markdown", "should_trigger": false},
+  {"query": "帮我做一份 Q3 季度复盘 PPT 幻灯片", "should_trigger": false}
+]

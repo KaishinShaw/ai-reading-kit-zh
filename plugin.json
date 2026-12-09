@@ -1,0 +1,18 @@
+{
+  "name": "ai-reading-kit-zh",
+  "displayName": "AI Reading Kit ZH · 速通一本书",
+  "version": "1.0.0",
+  "description": "Turn any book (PDF, EPUB, text, or title) into a 1-2 hour Chinese-first visual speedrun kit: chapter-by-chapter HTML handbook, interactive mind map, curated Chinese/English books & films with exact timestamps, and a playable knowledge quest game.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "KaishinShaw",
+    "url": "https://github.com/KaishinShaw"
+  },
+  "homepage": "https://github.com/KaishinShaw/ai-reading-kit-zh",
+  "repository": "https://github.com/KaishinShaw/ai-reading-kit-zh",
+  "suggestedPrompts": [
+    "帮我用 1~2 小时速通这本 PDF 书，生成全套精读手册、思维导图、延展书影单和闯关游戏",
+    "用 #AI读书 速通《思考，快与慢》，输出可视化精读手册、交互导图和通关小游戏并归档",
+    "把这份读书笔记整理成速通学习包，并帮我配齐三本延展中文书、影视精准导看片段和闯关测验"
+  ]
+}

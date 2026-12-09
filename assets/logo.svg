@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="AI Reading Kit Logo">
+  <!-- Transparent background with ~11% outer safe margin, high contrast on both light & dark themes -->
+  <defs>
+    <linearGradient id="coverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded tile badge -->
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="url(#coverGrad)"/>
+  <rect x="34" y="34" width="188" height="188" rx="34" fill="none" stroke="#99F6E4" stroke-opacity="0.35" stroke-width="3"/>
+
+  <!-- Open book pages -->
+  <path d="M62 84 C62 76 68 72 76 72 L120 72 C125 72 128 76 128 82 L128 178 C124 172 117 170 108 170 L74 170 C67 170 62 165 62 158 Z" fill="#F8FAFC"/>
+  <path d="M194 84 C194 76 188 72 180 72 L136 72 C131 72 128 76 128 82 L128 178 C132 172 139 170 148 170 L182 170 C189 170 194 165 194 158 Z" fill="#E2E8F0"/>
+  <!-- Spine shadow -->
+  <line x1="128" y1="78" x2="128" y2="178" stroke="#0F766E" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Left page outline lines (TOC skeleton) -->
+  <line x1="76" y1="96" x2="112" y2="96" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+  <line x1="76" y1="114" x2="106" y2="114" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+  <line x1="84" y1="130" x2="112" y2="130" stroke="#64748B" stroke-width="5" stroke-linecap="round"/>
+  <line x1="76" y1="148" x2="108" y2="148" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Right page mini mindmap nodes -->
+  <circle cx="152" cy="122" r="8" fill="#0F766E"/>
+  <circle cx="178" cy="98" r="6" fill="#0D9488"/>
+  <circle cx="180" cy="122" r="6" fill="#F59E0B"/>
+  <circle cx="178" cy="146" r="6" fill="#0D9488"/>
+  <path d="M158 117 L173 102 M160 122 L174 122 M158 127 L173 142" stroke="#0F766E" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Speedrun lightning / quest spark badge -->
+  <circle cx="186" cy="182" r="28" fill="url(#accentGrad)" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M190 165 L175 184 L185 184 L181 199 L197 179 L187 179 Z" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,40 @@
+{
+  "skill_name": "ai-book-speedrun",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想在 1~2 小时内速通《思考，快与慢》（目前没有 PDF，按公开资料来），请按目录骨干精讲、做交互思维导图、推荐三本延展书（优先简中）和几部影视并写清看哪几集或哪几分钟，最后做一个没看过书也能玩懂的闯关游戏，并归档到书架。",
+      "expected_output": "Complete archived reading kit containing 01-handbook.html (rendered via answer-me-with-html template doc), 02-mindmap.md + 02-mindmap.html, 03-quest-game.html (dual-mode with 3+ mechanics), index.html, and updated bookshelf.html.",
+      "files": [],
+      "assertions": [
+        "Handbook HTML exists and covers the book's 5-part real TOC structure plus Step 3 books and Step 4 films",
+        "All 3 recommended books explicitly state edition language following Simplified -> Traditional -> English fallback",
+        "Film recommendations prioritize US/HK/TW/CN and include specific episode numbers or minute ranges/scene anchors mapped to book concepts",
+        "Interactive mind map HTML is self-contained with zero external CDN dependencies and companion Markmap .md exists",
+        "Playable quest game HTML supports both beginner briefing mode and advanced mode with at least 3 distinct interactive mechanics and chapter explanations",
+        "archive_index.py generated both book index.html and parent bookshelf.html with valid relative links"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "这是我刚下载的一本 PDF 书 /tmp/sample-book.pdf，用 #AI读书 帮我两个小时速通它，记得先抓真实目录别瞎编，还要能导成 Excalidraw 概念图。",
+      "expected_output": "Runs extract_book.py inspect/chunk on the PDF first, produces full speedrun kit plus optional 02-concept-map.excalidraw.",
+      "files": [],
+      "assertions": [
+        "extract_book.py inspect was executed before drafting chapter walkthrough",
+        "Handbook source tag reflects the PDF file rather than public memory",
+        "Complete core suite (handbook, mindmap, game, archive index) plus Excalidraw concept diagram are produced"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "把这份读书笔记 notes.md 整理成一两小时速通学习包，要有精读页、思维导图和闯关测验游戏。",
+      "expected_output": "Ingests notes.md via extract_book.py or file read, builds logical skeleton, renders handbook, offline mind map, dual-mode quest game, and archives everything.",
+      "files": [],
+      "assertions": [
+        "Reconstructs a clear logical skeleton from the unstructured notes",
+        "Produces 01-handbook.html, 02-mindmap.html, 03-quest-game.html, and index.html"
+      ]
+    }
+  ]
+}
